@@ -468,6 +468,14 @@ vpnremy_tr:
       limit_hint: "Hesabınız tüm yapılandırmalarda toplam en fazla dokuz eşzamanlı bağlantıya izin verir. Verilen yapılandırma sayısı sınırsızdır."
       sessions: "%{count} etkin bağlantı. Hesap başına en fazla %{limit} eşzamanlı bağlantı."
 
+  android_account_key:
+    title: Android giriş anahtarı
+    reveal: Anahtarı göster
+    copy: Anahtarı kopyala
+    rotate: Anahtarı değiştir
+    rotate_confirmation: Eski anahtar artık çalışmayacak. Bu anahtarla giriş yapan uygulamaların oturumu kapatılacak ve anahtarla oluşturulan VPN yapılandırmaları iptal edilecek.
+    warning: Bu anahtarı parola gibi saklayın. Anahtarı bilen herkes hesabınıza giriş yapabilir.
+    private_only: Anahtarı botla özel sohbetten isteyin.
   device_registry:
     title: "Yapılandırmalarınız"
     usage: ""

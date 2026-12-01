@@ -466,6 +466,14 @@ vpnremy_zh:
       limit_hint: "每个账号的所有配置合计最多可同时建立九个连接。配置发放数量不限。"
       sessions: "当前连接数：%{count}。每个账户最多 %{limit} 个同时连接。"
 
+  android_account_key:
+    title: Android 登录密钥
+    reveal: 显示密钥
+    copy: 复制密钥
+    rotate: 更换密钥
+    rotate_confirmation: 旧密钥将失效。使用它登录的应用将退出账号，通过它创建的 VPN 配置也将被撤销。
+    warning: 请像保护密码一样保护此密钥。任何持有它的人都能登录你的账号。
+    private_only: 请在与机器人的私聊中请求密钥。
   device_registry:
     title: "您的配置"
     usage: ""

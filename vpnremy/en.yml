@@ -578,6 +578,14 @@ vpnremy_en:
       limit_hint: "Your account allows up to nine simultaneous connections across all configurations. Configuration issuance is unlimited."
       sessions: "%{count} active sessions. Up to %{limit} simultaneous sessions per account."
 
+  android_account_key:
+    title: Android sign-in key
+    reveal: Show key
+    copy: Copy key
+    rotate: Replace key
+    rotate_confirmation: The old key will stop working. Apps signed in with it will be signed out, and VPN configurations created with it will be revoked.
+    warning: Treat this key like a password. Anyone with it can sign in to your account.
+    private_only: Request the key in a private chat with the bot.
   device_registry:
     title: "Your configurations"
     usage: ""
