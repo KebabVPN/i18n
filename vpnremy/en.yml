@@ -176,6 +176,10 @@ vpnremy_en:
   # Server labels. Host records are shared by all brands.
   hosts:
     visible: [eu_ru_nl_1, eu_ru_us_1, ru_saint_petersburg_1]
+    country_codes:
+      eu_ru_nl_1: "NL"
+      eu_ru_us_1: "US"
+      ru_saint_petersburg_1: "RU"
     names:
       eu_nl_1: "🇳🇱 Netherlands"
       usa_fremont_1: "🇺🇸 USA"
