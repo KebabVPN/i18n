@@ -493,6 +493,8 @@ vpnremy_en:
       not_allowed: "❌ Generating promo codes is not available to you."
   # --------------------------------------------------------
   web:
+    home:
+      connect: "Connect"
     plans:
       checkout_pending: "A first-payment discount checkout is open. You can change the plan or payment method after it expires."
     promo:

@@ -371,6 +371,8 @@ vpnremy_tr:
       not_allowed: "❌ Promosyon kodu oluşturma sizin için kullanılamıyor."
   # --------------------------------------------------------
   web:
+    home:
+      connect: "Bağlan"
     plans:
       checkout_pending: "İlk ödeme indirimiyle açık bir ödemeniz var. Tarife veya ödeme yöntemini süresi dolduktan sonra değiştirebilirsiniz."
     promo:

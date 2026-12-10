@@ -371,6 +371,8 @@ vpnremy_zh:
       not_allowed: "❌ 您无法生成优惠码。"
   # --------------------------------------------------------
   web:
+    home:
+      connect: "连接"
     plans:
       checkout_pending: "首付款折扣订单尚未过期。过期后即可更改套餐或付款方式。"
     promo:
