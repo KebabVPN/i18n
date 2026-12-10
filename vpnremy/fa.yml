@@ -91,6 +91,7 @@ vpnremy_fa:
       pm_stripe_payment: 💳 Card, WeChat, Alipay, ApplePay, GPay
       pm_stripe_subscription: 💳 Card (subscription)
       pm_pay2day: 🇷🇺 SBP (RUB)
+      pm_crypto2328: "💎 USDT و سایر رمزارزها"
     text: |
       *%<plan>s — %<price>s*
 
@@ -336,16 +337,22 @@ vpnremy_fa:
       not_allowed: "❌ ساخت کد تخفیف برای شما در دسترس نیست."
   # --------------------------------------------------------
   web:
+    pm:
+      crypto2328: "USDT و سایر رمزارزها"
+    pay:
+      underpaid_title: "پرداخت ناقص"
+      underpaid_text: "مبلغ دریافتی کمتر از مبلغ کامل است، بنابراین اشتراک هنوز تمدید نشده است. مابقی را در صفحه پرداخت بپردازید یا به پشتیبانی پیام دهید."
     home:
       connect: "اتصال"
     plans:
       checkout_pending: "یک پرداخت با تخفیف اولین خرید باز است. پس از پایان اعتبار آن می‌توانید طرح یا روش پرداخت را تغییر دهید."
+      crypto2328_note: "شبکه و ارز را در صفحه پرداخت انتخاب کنید"
     promo:
       errors:
         checkout_pending: 'صبر کنید تا صورتحساب تخفیف‌دار فعلی منقضی شود، سپس کد تبلیغاتی را وارد کنید.'
         subscription_promo: "کد تبلیغاتی فقط برای پرداخت یک‌باره است. برای اشتراک، ابتدا بدون کد پرداخت کنید."
-      current_hint: برای پرداخت با SBP و از موجودی معرفی. پرداخت USDT با قیمت کامل است.
-      current_hint_no_usdt: برای پرداخت با SBP و از موجودی معرفی.
+      current_hint: "برای پرداخت با SBP، رمزارز و از موجودی معرفی. پرداخت USDT به آدرس شخصی با قیمت کامل است."
+      current_hint_no_usdt: "برای پرداخت با SBP، رمزارز و از موجودی معرفی."
     # The default texts name @Techru1; this brand has its own support bot.
     tg_login:
       inactive: "در حال حاضر امکان ورود به این حساب وجود ندارد. لطفاً به پشتیبانی پیام دهید: @vpnremy_support_bot"

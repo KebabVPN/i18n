@@ -101,6 +101,7 @@ vpnremy_zh:
       pm_stripe_payment: 💳 信用卡，WeChat，Alipay，ApplePay，GPay
       pm_stripe_subscription: 💳 信用卡 (订阅)
       pm_pay2day: 🇷🇺 SBP (RUB)
+      pm_crypto2328: "💎 USDT 及其他加密货币"
     text: |
       *%<plan>s — %<price>s*
 
@@ -371,16 +372,22 @@ vpnremy_zh:
       not_allowed: "❌ 您无法生成优惠码。"
   # --------------------------------------------------------
   web:
+    pm:
+      crypto2328: "USDT 及其他加密货币"
+    pay:
+      underpaid_title: "付款不足"
+      underpaid_text: "收到的金额少于应付金额，因此订阅尚未延长。请在付款页面补足差额，或联系客服。"
     home:
       connect: "连接"
     plans:
       checkout_pending: "首付款折扣订单尚未过期。过期后即可更改套餐或付款方式。"
+      crypto2328_note: "在付款页面选择网络和币种"
     promo:
       errors:
         checkout_pending: '请等待当前折扣订单过期，然后再输入促销码。'
         subscription_promo: "促销码仅适用于一次性付款。若要订阅，请先不使用促销码付款。"
-      current_hint: 适用于 SBP 付款和推荐余额付款。USDT 付款按原价收费。
-      current_hint_no_usdt: 适用于 SBP 付款和推荐余额付款。
+      current_hint: "适用于 SBP、加密货币和推荐余额付款。向个人地址支付 USDT 按原价收费。"
+      current_hint_no_usdt: "适用于 SBP、加密货币和推荐余额付款。"
     # The default texts name @Techru1; this brand has its own support bot.
     tg_login:
       inactive: "该账户目前无法登录，请联系客服 @vpnremy_support_bot。"

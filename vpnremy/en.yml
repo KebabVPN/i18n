@@ -128,6 +128,7 @@ vpnremy_en:
       pm_stripe_payment: 💳 Card, WeChat, Alipay, ApplePay, GPay
       pm_stripe_subscription: 💳 Card (subscription)
       pm_pay2day: By QR code
+      pm_crypto2328: "💎 USDT and other crypto"
       pm_ref_balance: 💰 From the referral balance
     text: |
       *The "%<plan>s" plan — %<price>s*
@@ -493,16 +494,22 @@ vpnremy_en:
       not_allowed: "❌ Generating promo codes is not available to you."
   # --------------------------------------------------------
   web:
+    pm:
+      crypto2328: "USDT and other crypto"
+    pay:
+      underpaid_title: "Not paid in full"
+      underpaid_text: "Less than the full amount arrived, so the subscription is not extended yet. Top up on the payment page or write to support and we will sort it out."
     home:
       connect: "Connect"
     plans:
       checkout_pending: "A first-payment discount checkout is open. You can change the plan or payment method after it expires."
+      crypto2328_note: "Choose the network and coin on the payment page"
     promo:
       errors:
         checkout_pending: 'Wait for the current discounted checkout to expire before entering a promo code.'
         subscription_promo: "A promo code works with a one-time payment. To subscribe, first pay without the promo code."
-      current_hint: Works with SBP and referral balance payments. USDT is charged at the full price.
-      current_hint_no_usdt: Works with SBP and referral balance payments.
+      current_hint: "Works with SBP, crypto and referral balance payments. USDT to your personal address is charged at the full price."
+      current_hint_no_usdt: "Works with SBP, crypto and referral balance payments."
     # The default texts name @Techru1; this brand has its own support bot.
     tg_login:
       inactive: "This account can not sign in right now. Please contact support @vpnremy_support_bot."

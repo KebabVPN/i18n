@@ -101,6 +101,7 @@ vpnremy_tr:
       pm_stripe_payment: 💳 Kart, WeChat, Alipay, ApplePay, GPay
       pm_stripe_subscription: 💳 Kart (abonelik)
       pm_pay2day: 🇷🇺 SBP (RUB)
+      pm_crypto2328: "💎 USDT ve diğer kripto paralar"
     text: |
       *%<plan>s — %<price>s*
 
@@ -371,16 +372,22 @@ vpnremy_tr:
       not_allowed: "❌ Promosyon kodu oluşturma sizin için kullanılamıyor."
   # --------------------------------------------------------
   web:
+    pm:
+      crypto2328: "USDT ve diğer kripto paralar"
+    pay:
+      underpaid_title: "Eksik ödeme"
+      underpaid_text: "Tam tutardan daha az ödeme geldi, bu yüzden abonelik henüz uzatılmadı. Kalan tutarı ödeme sayfasından gönderin veya desteğe yazın."
     home:
       connect: "Bağlan"
     plans:
       checkout_pending: "İlk ödeme indirimiyle açık bir ödemeniz var. Tarife veya ödeme yöntemini süresi dolduktan sonra değiştirebilirsiniz."
+      crypto2328_note: "Ağı ve coini ödeme sayfasında seçin"
     promo:
       errors:
         checkout_pending: 'Promosyon kodu girmeden önce mevcut indirimli ödeme süresinin dolmasını bekleyin.'
         subscription_promo: "Promosyon kodu tek seferlik ödemede geçerlidir. Abonelik için önce kod olmadan ödeme yapın."
-      current_hint: SBP ve referans bakiyesiyle yapılan ödemelerde geçerlidir. USDT ödemeleri tam fiyattan alınır.
-      current_hint_no_usdt: SBP ve referans bakiyesiyle yapılan ödemelerde geçerlidir.
+      current_hint: "SBP, kripto para ve referans bakiyesiyle yapılan ödemelerde geçerlidir. Kişisel adrese USDT ödemeleri tam fiyattan alınır."
+      current_hint_no_usdt: "SBP, kripto para ve referans bakiyesiyle yapılan ödemelerde geçerlidir."
     # The default texts name @Techru1; this brand has its own support bot.
     tg_login:
       inactive: "Bu hesapla şu anda giriş yapılamıyor. Lütfen destekle iletişime geçin: @vpnremy_support_bot."
